@@ -1,0 +1,4 @@
+# Copy to backend.hcl and fill in your own values.
+# The S3 bucket must exist, have versioning enabled, and block public access.
+bucket = "REPLACE-with-your-terraform-state-bucket"
+region = "ap-south-1"

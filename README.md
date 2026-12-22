@@ -4,7 +4,8 @@ A reference AWS platform built with Terraform: a three-AZ VPC, a hardened Amazon
 
 This is a personal reference implementation. It shows how I approach this kind of work; it is not code from any employer or client.
 
-![Architecture](docs/architecture.png)
+<img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/8452010e-e125-47c1-9426-2297d19d4ce0" />
+
 
 ## What's in it
 
